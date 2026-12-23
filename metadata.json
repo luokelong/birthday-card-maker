@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Card Maker",
+  "description": "Customize printable folded botanical birthday cards with greetings, inside messages, print guides, and vector themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
